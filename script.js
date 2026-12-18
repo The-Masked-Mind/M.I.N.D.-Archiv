@@ -2055,6 +2055,14 @@ const archiveUnlockPlan = [
   },    
 
   {
+    level: 14,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG",
+    page: "kapitel/kapitel_2/kapitel_2_episode_4"
+  },  
+
+
+  {
     level: 99,
     type: "PERSONENARCHIV · AKTENNACHTRAG",
     title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 3",
