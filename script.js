@@ -2057,10 +2057,9 @@ const archiveUnlockPlan = [
   {
     level: 14,
     type: "CHRONIKEN DER DUNKELHEIT",
-    title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG",
-    page: "kapitel/kapitel_2/kapitel_2_episode_4"
+    title: "EPISODE 5 - DAS ECHO DER VERGANGENHEIT",
+    page: "kapitel/kapitel_2/kapitel_2_episode_5"
   },  
-
 
   {
     level: 99,
