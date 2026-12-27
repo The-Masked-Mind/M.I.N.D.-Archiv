@@ -1266,7 +1266,7 @@ function connectArchiveAddendumAccess() {
       )].indexOf(details) + 1;
       const returnEpisodes = {
         1: { page: "kapitel/kapitel_2/kapitel_2_episode_2", title: "EPISODE 2 - DIE ERSTEN OPFER" },
-        2: { page: "kapitel/kapitel_2/kapitel_2_episode_4", title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG" }
+        2: { page: "kapitel/kapitel_2/kapitel_2_episode_3", title: "EPISODE 3 - STIMMEN AUS DER DUNKELHEIT" }
       };
       const target = returnEpisodes[addendumNumber];
       const content = details.querySelector(".addendumContent");
@@ -2041,6 +2041,13 @@ const archiveUnlockPlan = [
   },  
 
   {
+    level: 12,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 2",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
+  },
+
+  {
     level: 13,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG",
@@ -2049,13 +2056,6 @@ const archiveUnlockPlan = [
 
   {
     level: 13,
-    type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 2",
-    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
-  },    
-
-  {
-    level: 14,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 5 - DAS ECHO DER VERGANGENHEIT",
     page: "kapitel/kapitel_2/kapitel_2_episode_5"
@@ -2118,8 +2118,8 @@ function addArchiveReadingGuide(currentFilePath) {
       next: "kapitel/kapitel_2/kapitel_2_episode_3",
       addendum: 1
     },
-    "kapitel/kapitel_2/kapitel_2_episode_4": {
-      next: null,
+    "kapitel/kapitel_2/kapitel_2_episode_3": {
+      next: "kapitel/kapitel_2/kapitel_2_episode_4",
       addendum: 2
     }
   };
@@ -2184,7 +2184,7 @@ function addArchiveReadingGuide(currentFilePath) {
     }
     const addendum = findItem(
   bruderschaftPage,
-  special.addendum === 1 ? 11 : 13
+  special.addendum === 1 ? 11 : 12
 );
 
 if (addendum) {
