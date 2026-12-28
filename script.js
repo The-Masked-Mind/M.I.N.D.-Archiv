@@ -2193,7 +2193,7 @@ if (addendum) {
       addendum,
       "ZUM AKTENNACHTRAG: AUFZEICHNUNG " +
       (special.addendum === 1
-        ? "I - DIE FRAGE NACH DEM TOD"
+        ? "I - DER ERSTE RUF"
         : "II - DER GEFANGENE") +
       "\n(GESPRÄCH ZWISCHEN KON'DOR UND DEM OBERSTEN DER BRUDERSCHAFT)",
       special.addendum
