@@ -2020,18 +2020,20 @@ const archiveUnlockPlan = [
   },
 
   {
+    level: 10,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 1",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
+  },
+
+  {
     level: 11,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 2 - DIE ERSTEN OPFER",
     page: "kapitel/kapitel_2/kapitel_2_episode_2"
   },
 
-  {
-    level: 11,
-    type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 1",
-    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
-  },  
+  
 
   {
     level: 12,
