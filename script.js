@@ -2184,7 +2184,7 @@ function addArchiveReadingGuide(currentFilePath) {
     }
     const addendum = findItem(
   bruderschaftPage,
-  special.addendum === 1 ? 11 : 12
+  special.addendum === 1 ? 10 : 12
 );
 
 if (addendum) {
