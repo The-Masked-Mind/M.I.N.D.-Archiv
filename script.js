@@ -2116,8 +2116,8 @@ function addArchiveReadingGuide(currentFilePath) {
   // Separate Ziele: Die nächste Episode ist nicht derselbe Leseschritt
   // wie der optionale Aktennachtrag.
   const episodeLinks = {
-    "kapitel/kapitel_2/kapitel_2_episode_2": {
-      next: "kapitel/kapitel_2/kapitel_2_episode_3",
+    "kapitel/kapitel_2/kapitel_2_episode_1": {
+      next: "kapitel/kapitel_2/kapitel_2_episode_2",
       addendum: 1
     },
     "kapitel/kapitel_2/kapitel_2_episode_3": {
