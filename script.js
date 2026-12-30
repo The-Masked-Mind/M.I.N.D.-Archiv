@@ -2120,9 +2120,21 @@ function addArchiveReadingGuide(currentFilePath) {
       next: "kapitel/kapitel_2/kapitel_2_episode_2",
       addendum: 1
     },
+    "kapitel/kapitel_2/kapitel_2_episode_2": {
+      next: "kapitel/kapitel_2/kapitel_2_episode_3",
+      addendum: 2
+    },
     "kapitel/kapitel_2/kapitel_2_episode_3": {
       next: "kapitel/kapitel_2/kapitel_2_episode_4",
-      addendum: 2
+      addendum: 3
+    },
+    "kapitel/kapitel_2/kapitel_2_episode_4": {
+      next: "kapitel/kapitel_2/kapitel_2_episode_5",
+      addendum: 4
+    },
+    "kapitel/kapitel_2/kapitel_2_episode_5": {
+      next: "kapitel/kapitel_2/kapitel_2_episode_6",
+      addendum: 5
     }
   };
   const bruderschaftPage = "personenarchiv/die_bruderschaft_von_thar'ghul";
