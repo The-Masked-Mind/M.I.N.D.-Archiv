@@ -1726,6 +1726,94 @@ function connectArchiveMessageTerminal(
        HTML-DATEI LADEN
     ===================================================== */
 
+    /* =====================================================
+   AUTOMATISCHE SPRECHERLEGENDE
+===================================================== */
+
+function addSpeakerLegends() {
+
+  const speakers = {
+    sl: "Slasher",
+    ma: "Matthias",
+    ko: "Kon'dor",
+    li: "Liam",
+    ok: "Okkultist",
+    as: "Askarion",
+    ob: "Der Oberste",
+    br1: "Bruder 1",
+    br2: "Bruder 2",
+    ne: "Nebenrollen"
+  };
+
+  function createLegend(container, isAddendum = false) {
+
+    if (container.querySelector(":scope > .speakerLegend")) {
+      return;
+    }
+
+    const dialogues = [...container.querySelectorAll(".storyDialogue")]
+      .filter(dialogue => {
+        if (dialogue.closest(".classifiedReveal")) {
+          return false;
+        }
+
+        return isAddendum
+          ? dialogue.closest(".addendumContent") === container
+          : !dialogue.closest(".mindArchiveAddendum");
+      });
+
+    const activeSpeakers = Object.entries(speakers)
+      .filter(([code]) =>
+        dialogues.some(dialogue =>
+          dialogue.classList.contains(code)
+        )
+      );
+
+    if (!activeSpeakers.length) return;
+
+    const legend = document.createElement("div");
+    legend.className = "speakerLegend";
+
+    const title = document.createElement("div");
+    title.className = "speakerLegendTitle";
+    title.textContent = "M.I.N.D. // SPRECHERIDENTIFIKATION";
+
+    const list = document.createElement("div");
+    list.className = "speakerLegendList";
+
+    activeSpeakers.forEach(([code, name]) => {
+
+      const item = document.createElement("div");
+
+      item.className =
+        `storyDialogue ${code} speakerLegendItem`;
+
+      item.textContent = name;
+
+      list.append(item);
+    });
+
+    legend.append(title, list);
+
+    const subtitle = container.querySelector(".archiveSubtitle");
+
+    if (!isAddendum && subtitle &&
+        !subtitle.closest(".mindArchiveAddendum")) {
+      subtitle.after(legend);
+    } else {
+      container.prepend(legend);
+    }
+  }
+
+  createLegend(contentArea);
+
+  contentArea.querySelectorAll(
+    ".mindArchiveAddendum.unlocked .addendumContent"
+  ).forEach(container => {
+    createLegend(container, true);
+  });
+}
+
 async function loadPage(filePath) {
   if (
     !contentArea ||
@@ -1765,6 +1853,7 @@ async function loadPage(filePath) {
     updatePageTileAccess();
     connectClassifiedReveals();
     connectArchiveAddendumAccess();
+    addSpeakerLegends();
     addArchiveReadingGuide(filePath);
 
     /* Auf dem PC nach ganz oben springen */
