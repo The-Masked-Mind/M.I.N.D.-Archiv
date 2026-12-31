@@ -2266,19 +2266,7 @@ if (info) {
   }
 }
 
-if (addendum) {
-  buttons.append(
-    makeButton(
-      addendum,
-      "ZUM AKTENNACHTRAG: AUFZEICHNUNG " +
-      (special.addendum === 1
-        ? "I - DER ERSTE RUF"
-        : "II - DER GEFANGENE") +
-      "\n(GESPRÄCH ZWISCHEN KON'DOR UND DEM OBERSTEN DER BRUDERSCHAFT)",
-      special.addendum
-    )
-  );
-}
+
     guide.append(buttons);
     contentArea.append(guide);
     return;
