@@ -2033,7 +2033,12 @@ const archiveUnlockPlan = [
     page: "kapitel/kapitel_2/kapitel_2_episode_2"
   },
 
-  
+  {
+    level: 11,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 2",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
+  },
 
   {
     level: 12,
@@ -2045,7 +2050,7 @@ const archiveUnlockPlan = [
   {
     level: 12,
     type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 2",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 3",
     page: "personenarchiv/die_bruderschaft_von_thar'ghul",
   },
 
@@ -2055,34 +2060,55 @@ const archiveUnlockPlan = [
     title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG",
     page: "kapitel/kapitel_2/kapitel_2_episode_4"
   },  
-
+  
   {
     level: 13,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 4",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
+  },
+
+  {
+    level: 14,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 5 - DAS ECHO DER VERGANGENHEIT",
     page: "kapitel/kapitel_2/kapitel_2_episode_5"
   },  
 
   {
-    level: 99,
-    type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 3",
-    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
-  },  
-
-  {
-    level: 99,
-    type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 4",
-    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
-  },  
-
-  {
-    level: 99,
+    level: 15,
     type: "PERSONENARCHIV · AKTENNACHTRAG",
     title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 5",
     page: "personenarchiv/die_bruderschaft_von_thar'ghul",
   },  
+
+  {
+    level: 16,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "EPISODE 6 - WALPURGISNACHT",
+    page: "kapitel/kapitel_2/kapitel_2_episode_6"
+  }, 
+
+  {
+    level: 17,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 6",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
+  }, 
+
+  {
+    level: 18,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "KAPITEL 3 - DIE ERLÖSUNG · EPISODE 1 - EIN ALTER BEKANNTER",
+    page: "kapitel/kapitel_3/kapitel_3_episode_1"
+  }, 
+
+  {
+    level: 19,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "EPISODE 2 - ???",
+    page: "kapitel/kapitel_3/kapitel_3_episode_2"
+  }, 
 
   {
     level: 99,
