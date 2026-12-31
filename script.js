@@ -1294,7 +1294,7 @@ const returnEpisodes = {
         const returnButton = document.createElement("button");
         returnButton.type = "button";
         returnButton.className = "archiveReadingGuideButton archiveAddendumReturn";
-        returnButton.textContent = `ZURÜCK ZU: ${target.title}`;
+        returnButton.textContent = `WEITER ZU: ${target.title}`;
         returnButton.style.marginTop = "20px";
         returnButton.addEventListener("click", () => openArchivePage(target.page, returnButton));
         content.append(returnButton);
