@@ -1265,9 +1265,27 @@ function connectArchiveAddendumAccess() {
         "details.mindArchiveAddendum[data-reveal-level]"
       )].indexOf(details) + 1;
       const returnEpisodes = {
-        1: { page: "kapitel/kapitel_2/kapitel_2_episode_2", title: "EPISODE 2 - DIE ERSTEN OPFER" },
-        2: { page: "kapitel/kapitel_2/kapitel_2_episode_3", title: "EPISODE 3 - STIMMEN AUS DER DUNKELHEIT" }
-      };
+  1: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_1",
+    title: "EPISODE 1 - DER PLAN"
+  },
+  2: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_2",
+    title: "EPISODE 2 - DIE ERSTEN OPFER"
+  },
+  3: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_3",
+    title: "EPISODE 3 - STIMMEN AUS DER DUNKELHEIT"
+  },
+  4: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_4",
+    title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG"
+  },
+  5: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_5",
+    title: "EPISODE 5 - DAS ECHO DER VERGANGENHEIT"
+  }
+};
       const target = returnEpisodes[addendumNumber];
       const content = details.querySelector(".addendumContent");
       if (allowed && target && content && !content.querySelector(".archiveAddendumReturn")) {
@@ -2222,10 +2240,31 @@ function addArchiveReadingGuide(currentFilePath) {
       note.textContent = "Die nächste Episode ist noch nicht im Archiv erfasst.";
       guide.append(note);
     }
-    const addendum = findItem(
-  bruderschaftPage,
-  special.addendum === 1 ? 10 : 12
-);
+const addendumInformation = {
+  1: { level: 10, title: "I - DER ERSTE RUF" },
+  2: { level: 11, title: "II - DIE FRAGE NACH DEM TOD" },
+  3: { level: 12, title: "III - DER GEFANGENE" },
+  4: { level: 13, title: "IV - JENSEITS DES SCHLEIERS" },
+  5: { level: 15, title: "V - UNTER BRÜDERN" }
+};
+
+const info = addendumInformation[special.addendum];
+
+if (info) {
+  const addendum = findItem(bruderschaftPage, info.level);
+
+  if (addendum) {
+    buttons.append(
+      makeButton(
+        addendum,
+        "ZUM AKTENNACHTRAG: AUFZEICHNUNG " +
+        info.title +
+        "\n(GESPRÄCH ZWISCHEN KON'DOR UND DEM OBERSTEN DER BRUDERSCHAFT)",
+        special.addendum
+      )
+    );
+  }
+}
 
 if (addendum) {
   buttons.append(
