@@ -7119,3 +7119,11 @@ button.maskOverviewCard:hover {
   font-weight: 700;
   letter-spacing: 1px;
 }
+
+.storyTime {
+  margin: 30px 0;
+  text-align: center;
+  font-style: italic;
+  color: #9ca9ad;
+  letter-spacing: 2px;
+}
