@@ -2110,17 +2110,31 @@ const archiveUnlockPlan = [
   }, 
 
   {
-    level: 18,
+    level: 17,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "KAPITEL 3 - DIE ERLÖSUNG · EPISODE 1 - EIN ALTER BEKANNTER",
     page: "kapitel/kapitel_3/kapitel_3_episode_1"
   }, 
 
   {
-    level: 19,
+    level: 18,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 2 - ???",
     page: "kapitel/kapitel_3/kapitel_3_episode_2"
+  }, 
+
+  {
+    level: 19,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "EPISODE 3 - ???",
+    page: "kapitel/kapitel_3/kapitel_3_episode_3"
+  }, 
+
+  {
+    level: 20,
+    type: "CHRONIKEN DER DUNKELHEIT",
+    title: "EPISODE 4 - ???",
+    page: "kapitel/kapitel_3/kapitel_3_episode_4"
   }, 
 
   {  
