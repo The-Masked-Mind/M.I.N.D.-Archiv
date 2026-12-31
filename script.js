@@ -2103,35 +2103,35 @@ const archiveUnlockPlan = [
   },  
 
   {
-    level: 16,
+    level: 100,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 6 - WALPURGISNACHT",
     page: "kapitel/kapitel_2/kapitel_2_episode_6"
   }, 
 
   {
-    level: 17,
+    level: 100,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "KAPITEL 3 - DIE ERLÖSUNG · EPISODE 1 - EIN ALTER BEKANNTER",
     page: "kapitel/kapitel_3/kapitel_3_episode_1"
   }, 
 
   {
-    level: 18,
+    level: 100,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 2 - ???",
     page: "kapitel/kapitel_3/kapitel_3_episode_2"
   }, 
 
   {
-    level: 19,
+    level: 100,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 3 - ???",
     page: "kapitel/kapitel_3/kapitel_3_episode_3"
   }, 
 
   {
-    level: 20,
+    level: 100,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 4 - ???",
     page: "kapitel/kapitel_3/kapitel_3_episode_4"
@@ -2151,6 +2151,8 @@ const archiveUnlockPlan = [
     page: "bestarium/kondor",
     showInGuide: false
   }
+
+  
 
 ];
 
