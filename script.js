@@ -1264,28 +1264,30 @@ function connectArchiveAddendumAccess() {
       const addendumNumber = [...document.querySelectorAll(
         "details.mindArchiveAddendum[data-reveal-level]"
       )].indexOf(details) + 1;
-      const returnEpisodes = {
+      
+const returnEpisodes = {
   1: {
-    page: "kapitel/kapitel_2/kapitel_2_episode_1",
-    title: "EPISODE 1 - DER PLAN"
-  },
-  2: {
     page: "kapitel/kapitel_2/kapitel_2_episode_2",
     title: "EPISODE 2 - DIE ERSTEN OPFER"
   },
-  3: {
+  2: {
     page: "kapitel/kapitel_2/kapitel_2_episode_3",
     title: "EPISODE 3 - STIMMEN AUS DER DUNKELHEIT"
   },
-  4: {
+  3: {
     page: "kapitel/kapitel_2/kapitel_2_episode_4",
     title: "EPISODE 4 - EINE UNERWARTETE VERBINDUNG"
   },
-  5: {
+  4: {
     page: "kapitel/kapitel_2/kapitel_2_episode_5",
     title: "EPISODE 5 - DAS ECHO DER VERGANGENHEIT"
+  },
+  5: {
+    page: "kapitel/kapitel_2/kapitel_2_episode_6",
+    title: "EPISODE 6 - WALPURGISNACHT"
   }
 };
+
       const target = returnEpisodes[addendumNumber];
       const content = details.querySelector(".addendumContent");
       if (allowed && target && content && !content.querySelector(".archiveAddendumReturn")) {
