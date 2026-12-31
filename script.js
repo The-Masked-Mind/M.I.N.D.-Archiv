@@ -2110,13 +2110,6 @@ const archiveUnlockPlan = [
   }, 
 
   {
-    level: 17,
-    type: "PERSONENARCHIV · AKTENNACHTRAG",
-    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 6",
-    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
-  }, 
-
-  {
     level: 18,
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "KAPITEL 3 - DIE ERLÖSUNG · EPISODE 1 - EIN ALTER BEKANNTER",
@@ -2128,6 +2121,13 @@ const archiveUnlockPlan = [
     type: "CHRONIKEN DER DUNKELHEIT",
     title: "EPISODE 2 - ???",
     page: "kapitel/kapitel_3/kapitel_3_episode_2"
+  }, 
+
+  {  
+    level: 99,
+    type: "PERSONENARCHIV · AKTENNACHTRAG",
+    title: "DIE BRUDERSCHAFT VON THAR'GHUL - AUFZEICHNUNG 6",
+    page: "personenarchiv/die_bruderschaft_von_thar'ghul",
   }, 
 
   {
