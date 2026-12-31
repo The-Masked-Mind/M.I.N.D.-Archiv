@@ -2254,7 +2254,7 @@ if (info) {
   const addendum = findItem(bruderschaftPage, info.level);
 
   if (addendum) {
-    buttons.append(
+    buttons.prepend(
       makeButton(
         addendum,
         "ZUM AKTENNACHTRAG: AUFZEICHNUNG " +
